@@ -33,5 +33,22 @@
         </div>
       </section>
     </div>
+    <script>
+      const orangeBtn = document.querySelector(".orange");
+      const whiteBtn = document.querySelector(".white");
+      const bikeImage = document.querySelector(".image picture img");
+      orangeBtn.addEventListener("click", () => {
+        bikeImage.src = "images/KTM_250_Adventure_Orange.webp";
+        orangeBtn.style.border = "2px solid #FF6600";
+        whiteBtn.style.border = "2px solid #CCCCCC";
+        // orangeBtn.style.scale = "1.1";
+      });
+      whiteBtn.addEventListener("click", () => {
+        bikeImage.src = "images/KTM_250_Adventure_White.webp";
+        whiteBtn.style.border = "2px solid #FF6600";
+        orangeBtn.style.border = "2px solid #CCCCCC";
+        // whiteBtn.style.scale = "1.1";
+      });
+    </script>
   </body>
 </html>
